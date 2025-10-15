@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: white;
+    height: 50px;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #800000;
+    font-weight: bold;
+}
+
+.social img {
+    width: 50px;
+}
+
+.logo img {
+    width: 50px;
+}
+
+.hero {
+    height: 400px;
+    background: url("./img/main-min.png");
+    background-repeat: no-repeat;
+    color: #800000;
+    text-align: left;
+    padding: 0px 30px 80px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 0px;
+}
+
+.hero p {
+    font-style: italic;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.hero .btn {
+    color: white;
+    background-color: #800000;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: white;
+    color: #800000;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.specials, .songs {
+    background: #800000;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.specials h2, .songs h2 {
+    margin: 0;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 30px;
+}
+
+.card {
+    padding: 15px;
+    max-width: auto;
+}
+
+.card img {
+    width: 100%;
+}
+
+footer {
+    background: white;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+    color: #800000;
+}
+
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero {
+    text-align: left;
+  }
+
+  header {
+    display: flex;
+    gap: 10px;
+  }
+
+  header ul {
+    gap: 10px;
+  }
+}
+
+h1 {
+    text-align: center;
+}
+
+#container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.item {
+    text-align: center;
+    padding: 20px;
+    max-width: 300px;
+}
+
+.item img {
+    min-width: 200px;    
+}
